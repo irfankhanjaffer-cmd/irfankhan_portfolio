@@ -29,9 +29,13 @@ function CaseStudyModal({ project, onClose }) {
       if (e.key === 'Escape') onClose();
     };
     document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+    window.__lenis?.stop();
     window.addEventListener('keydown', onKey);
     return () => {
       document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
+      window.__lenis?.start();
       window.removeEventListener('keydown', onKey);
     };
   }, [project, onClose]);
@@ -50,6 +54,7 @@ function CaseStudyModal({ project, onClose }) {
           />
           <motion.div
             key="m-card"
+            data-lenis-prevent
             initial={{ opacity: 0, y: 28, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1, transition: { duration: 0.32 } }}
             exit={{ opacity: 0, y: 20, scale: 0.98, transition: { duration: 0.2 } }}
@@ -88,7 +93,10 @@ function CaseStudyModal({ project, onClose }) {
               </div>
             </div>
 
-            <div className="overflow-y-auto p-6 sm:p-8">
+            <div
+              data-lenis-prevent
+              className="overflow-y-auto overscroll-contain p-6 sm:p-8"
+            >
               <div className="grid gap-8 md:grid-cols-3">
                 <div className="md:col-span-2">
                   <p className="text-[11px] uppercase tracking-[0.16em] text-ink-muted">Overview</p>

@@ -23,6 +23,24 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // Lock background portfolio scroll (both native & Lenis) when nav drawer is open
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.style.overflow = 'hidden';
+      document.documentElement.style.overflow = 'hidden';
+      window.__lenis?.stop();
+    } else {
+      document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
+      window.__lenis?.start();
+    }
+    return () => {
+      document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
+      window.__lenis?.start();
+    };
+  }, [menuOpen]);
+
   useEffect(() => {
     const sections = NAV_ITEMS.map((i) => document.getElementById(i.id)).filter(Boolean);
     if (!sections.length) return;
@@ -127,10 +145,11 @@ export default function Navbar() {
             />
             <motion.aside
               key="nav-drawer"
+              data-lenis-prevent
               initial={{ x: '105%' }}
               animate={{ x: '0%', transition: { duration: 0.55, ease: [0.76, 0, 0.24, 1] } }}
               exit={{ x: '105%', transition: { duration: 0.45, ease: [0.76, 0, 0.24, 1] } }}
-              className="fixed top-0 right-0 bottom-0 z-[70] flex w-full max-w-[460px] flex-col justify-between bg-ink px-10 py-14 text-white shadow-2xl sm:px-14"
+              className="fixed top-0 right-0 bottom-0 z-[70] flex w-full max-w-[460px] flex-col justify-between overflow-y-auto overscroll-contain bg-ink px-10 py-14 text-white shadow-2xl sm:px-14"
             >
               <div className="pointer-events-none absolute top-[-12%] -left-12 bottom-[-12%] w-24 rounded-l-[100%] bg-ink" />
 

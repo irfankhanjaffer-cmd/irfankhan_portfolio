@@ -80,7 +80,10 @@ export default function PortfolioBot() {
               </button>
             </div>
 
-            <div className="flex-1 space-y-3 overflow-y-auto p-3.5">
+            <div
+              data-lenis-prevent
+              className="flex-1 space-y-3 overflow-y-auto overscroll-contain p-3.5"
+            >
               {messages.map((m, i) => (
                 <div
                   key={i}

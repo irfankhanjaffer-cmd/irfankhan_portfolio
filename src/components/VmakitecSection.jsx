@@ -102,45 +102,23 @@ export default function VmakitecSection({ onSelectService }) {
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {VMAKITEC.services.map((service, idx) => {
               const Icon = SERVICE_ICONS[service.title] || Code2;
-              const isFeatured = service.title === 'AI Solutions';
 
               return (
                 <div
                   key={service.title}
-                  className={`group relative flex flex-col justify-between overflow-hidden rounded-3xl border p-7 transition-all duration-300 hover:-translate-y-1.5 ${
-                    isFeatured
-                      ? 'border-cobalt/70 bg-gradient-to-br from-cobalt/25 via-[#1C2136] to-[#151822] shadow-2xl shadow-cobalt/15'
-                      : 'border-white/10 bg-white/[0.04] hover:border-cobalt/60 hover:bg-white/[0.07]'
-                  }`}
+                  className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-cobalt/60 hover:bg-white/[0.07]"
                 >
                   {/* Top glowing hover accent bar */}
-                  <div
-                    className={`absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-cobalt via-sky-400 to-cobalt transition-opacity duration-300 ${
-                      isFeatured ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'
-                    }`}
-                  />
+                  <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-cobalt via-sky-400 to-cobalt opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
                   <div>
                     <div className="flex items-start justify-between gap-3">
-                      <div
-                        className={`flex h-11 w-11 items-center justify-center rounded-2xl transition-colors duration-300 ${
-                          isFeatured
-                            ? 'bg-cobalt text-white'
-                            : 'bg-cobalt/15 text-cobalt-soft group-hover:bg-cobalt group-hover:text-white'
-                        }`}
-                      >
+                      <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cobalt/15 text-cobalt-soft transition-colors duration-300 group-hover:bg-cobalt group-hover:text-white">
                         <Icon className="h-5 w-5" />
                       </div>
-                      <div className="flex flex-col items-end gap-1.5">
-                        <span className="text-[11px] font-medium tracking-wider text-white/40">
-                          0{idx + 1}
-                        </span>
-                        {isFeatured && (
-                          <span className="rounded-full bg-cobalt px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white">
-                            Flagship
-                          </span>
-                        )}
-                      </div>
+                      <span className="text-[11px] font-medium tracking-wider text-white/40">
+                        0{idx + 1}
+                      </span>
                     </div>
 
                     <h4 className="mt-6 text-2xl font-normal tracking-tight text-white">
@@ -164,11 +142,7 @@ export default function VmakitecSection({ onSelectService }) {
                   <a
                     href="#contact"
                     onClick={() => onSelectService(service.title)}
-                    className={`mt-8 inline-flex w-full items-center justify-between rounded-2xl border px-4 py-3 text-xs font-medium transition-all duration-300 ${
-                      isFeatured
-                        ? 'border-cobalt bg-cobalt text-white hover:bg-cobalt-hover'
-                        : 'border-white/15 bg-white/[0.04] text-white/85 group-hover:border-cobalt group-hover:bg-cobalt group-hover:text-white'
-                    }`}
+                    className="mt-8 inline-flex w-full items-center justify-between rounded-2xl border border-white/15 bg-white/[0.04] px-4 py-3 text-xs font-medium text-white/85 transition-all duration-300 group-hover:border-cobalt group-hover:bg-cobalt group-hover:text-white"
                   >
                     <span>Request {service.title}</span>
                     <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
