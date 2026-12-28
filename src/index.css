@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #ffffff;
+    color: #1c1d20;
+    font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #1c1d20;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+/* Giant hero marquee (Dennis Snellenberg / Aadarsh Rai style) */
+@keyframes marquee-x {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.hero-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-x 24s linear infinite;
+  will-change: transform;
+}
+
+/* Subtle slow globe rotation */
+@keyframes spin-globe {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-globe {
+  animation: spin-globe 14s linear infinite;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero-marquee,
+  .spin-globe {
+    animation: none;
+  }
+}
+
+/* Minimal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #b5b7ba;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #455ce9;
+}

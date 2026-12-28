@@ -1,0 +1,227 @@
+<svg viewBox="0 0 1280 800" width="1280" height="800" xmlns="http://www.w3.org/2000/svg" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061523" />
+      <stop offset="50%" stop-color="#0a1628" />
+      <stop offset="100%" stop-color="#0e1b36" />
+    </linearGradient>
+    <linearGradient id="accentTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="accentRose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.05)" stroke-width="1" />
+    </pattern>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf" />
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8" />
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="800" fill="url(#bgGrad)" />
+  <rect width="1280" height="800" fill="url(#grid)" />
+
+  <!-- Subtle Glow Orbs -->
+  <circle cx="160" cy="120" r="220" fill="rgba(45, 212, 191, 0.06)" />
+  <circle cx="1120" cy="680" r="260" fill="rgba(129, 140, 248, 0.07)" />
+
+  <!-- Header -->
+  <rect x="48" y="34" width="230" height="28" rx="14" fill="rgba(45, 212, 191, 0.12)" stroke="rgba(45, 212, 191, 0.4)" />
+  <text x="163" y="52" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="800" letter-spacing="1.4">SYSTEM ARCHITECTURE</text>
+
+  <text x="48" y="98" fill="#f8fafc" font-size="34" font-weight="800" letter-spacing="-0.5">MindTwin</text>
+  <text x="218" y="98" fill="#38bdf8" font-size="24" font-weight="600">AI Mental Health Monitoring Platform</text>
+  <text x="48" y="124" fill="#94a3b8" font-size="14">Final-year project (ongoing) · 3 user groups · Wear OS SOS · 27/28 crisis recall on unseen test set</text>
+
+  <!-- Tech Stack Badges (top right) -->
+  <g transform="translate(705, 42)">
+    <rect x="0" y="0" width="88" height="28" rx="8" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.35)" />
+    <text x="44" y="18" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">Flutter</text>
+
+    <rect x="96" y="0" width="94" height="28" rx="8" fill="rgba(251,191,36,0.12)" stroke="rgba(251,191,36,0.35)" />
+    <text x="143" y="18" text-anchor="middle" fill="#fcd34d" font-size="12" font-weight="700">Firebase</text>
+
+    <rect x="198" y="0" width="88" height="28" rx="8" fill="rgba(45,212,191,0.12)" stroke="rgba(45,212,191,0.35)" />
+    <text x="242" y="18" text-anchor="middle" fill="#5eead4" font-size="12" font-weight="700">Node.js</text>
+
+    <rect x="294" y="0" width="90" height="28" rx="8" fill="rgba(129,140,248,0.12)" stroke="rgba(129,140,248,0.35)" />
+    <text x="339" y="18" text-anchor="middle" fill="#a5b4fc" font-size="12" font-weight="700">FastAPI</text>
+
+    <rect x="392" y="0" width="128" height="28" rx="8" fill="rgba(244,63,94,0.14)" stroke="rgba(251,113,133,0.4)" />
+    <text x="456" y="18" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="700">scikit-learn</text>
+  </g>
+
+  <!-- COLUMN 1: FLUTTER CLIENT -->
+  <g transform="translate(48, 162)">
+    <rect width="265" height="450" rx="16" fill="rgba(15, 23, 42, 0.78)" stroke="rgba(45, 212, 191, 0.45)" stroke-width="1.5" />
+    <rect width="265" height="6" rx="3" fill="url(#accentTeal)" />
+    <text x="20" y="34" fill="#5eead4" font-size="12" font-weight="800" letter-spacing="1.1">1. CLIENT LAYER</text>
+    <text x="20" y="58" fill="#f8fafc" font-size="20" font-weight="700">Flutter Mobile &amp; Web</text>
+
+    <rect x="16" y="78" width="233" height="170" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="102" fill="#2dd4bf" font-size="14" font-weight="700">Patient App (APP_MODE=patient)</text>
+    <text x="30" y="126" fill="#cbd5e1" font-size="12.5">• Daily Mood, Sleep &amp; Energy Logs</text>
+    <text x="30" y="148" fill="#cbd5e1" font-size="12.5">• PHQ-9, GAD-7 &amp; C-SSRS Screeners</text>
+    <text x="30" y="170" fill="#cbd5e1" font-size="12.5">• Wear OS &amp; Health Connect Vitals</text>
+    <text x="30" y="192" fill="#cbd5e1" font-size="12.5">• AI Companion Chat &amp; Voice Journal</text>
+    <text x="30" y="214" fill="#fda4af" font-size="12.5" font-weight="600">• Offline-Queued One-Tap SOS</text>
+    <text x="30" y="236" fill="#94a3b8" font-size="11.5">Local SQLite + Dart Rule Fallback</text>
+
+    <rect x="16" y="264" width="233" height="168" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="288" fill="#38bdf8" font-size="14" font-weight="700">Therapist &amp; Caregiver Roles</text>
+    <text x="30" y="312" fill="#cbd5e1" font-size="12.5">• Live Risk Roster &amp; Drift Charts</text>
+    <text x="30" y="334" fill="#cbd5e1" font-size="12.5">• Real-Time Crisis Alerts Center</text>
+    <text x="30" y="356" fill="#cbd5e1" font-size="12.5">• Caregiver SOS &amp; Status Alerts</text>
+    <text x="30" y="378" fill="#cbd5e1" font-size="12.5">• AI Pre-Session Brief &amp; PDFs</text>
+    <text x="30" y="400" fill="#cbd5e1" font-size="12.5">• Invite-Code Patient Linking</text>
+    <text x="30" y="422" fill="#94a3b8" font-size="11.5">3 User Groups · Role-Gated UI</text>
+  </g>
+
+  <!-- COLUMN 2: FIREBASE -->
+  <g transform="translate(358, 162)">
+    <rect width="265" height="450" rx="16" fill="rgba(15, 23, 42, 0.78)" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1.5" />
+    <rect width="265" height="6" rx="3" fill="url(#accentPurple)" />
+    <text x="20" y="34" fill="#7dd3fc" font-size="12" font-weight="800" letter-spacing="1.1">2. AUTH &amp; REALTIME STORE</text>
+    <text x="20" y="58" fill="#f8fafc" font-size="20" font-weight="700">Firebase Platform</text>
+
+    <rect x="16" y="78" width="233" height="106" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="102" fill="#fcd34d" font-size="14" font-weight="700">Firebase Auth &amp; Rules</text>
+    <text x="30" y="126" fill="#cbd5e1" font-size="12.5">• 3 Roles: patient/therapist/caregiver</text>
+    <text x="30" y="148" fill="#cbd5e1" font-size="12.5">• Strict firestore.rules Ownership</text>
+    <text x="30" y="170" fill="#cbd5e1" font-size="12.5">• Therapist-Assigned Access Only</text>
+
+    <rect x="16" y="198" width="233" height="136" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="222" fill="#38bdf8" font-size="14" font-weight="700">Cloud Firestore (Source of Truth)</text>
+    <text x="30" y="246" fill="#cbd5e1" font-size="12.5">• daily_logs &amp; vitals (5-min windows)</text>
+    <text x="30" y="268" fill="#cbd5e1" font-size="12.5">• clinical_assessments (PHQ-9/C-SSRS)</text>
+    <text x="30" y="290" fill="#cbd5e1" font-size="12.5">• crisis_events (Deterministic IDs)</text>
+    <text x="30" y="312" fill="#cbd5e1" font-size="12.5">• appointments, chats &amp; invite_codes</text>
+
+    <rect x="16" y="348" width="233" height="84" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="372" fill="#5eead4" font-size="14" font-weight="700">Firebase Cloud Messaging</text>
+    <text x="30" y="396" fill="#cbd5e1" font-size="12.5">• High-Priority Crisis Push Alerts</text>
+    <text x="30" y="418" fill="#cbd5e1" font-size="12.5">• Unacknowledged SLA Escalation</text>
+  </g>
+
+  <!-- COLUMN 3: NODE.JS BACKEND -->
+  <g transform="translate(668, 162)">
+    <rect width="265" height="450" rx="16" fill="rgba(15, 23, 42, 0.78)" stroke="rgba(129, 140, 248, 0.45)" stroke-width="1.5" />
+    <rect width="265" height="6" rx="3" fill="url(#accentPurple)" />
+    <text x="20" y="34" fill="#a5b4fc" font-size="12" font-weight="800" letter-spacing="1.1">3. DIGITAL TWIN &amp; API</text>
+    <text x="20" y="58" fill="#f8fafc" font-size="20" font-weight="700">Node.js Backend</text>
+
+    <rect x="16" y="78" width="233" height="122" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="102" fill="#a5b4fc" font-size="14" font-weight="700">Digital Twin Baseline Engine</text>
+    <text x="30" y="126" fill="#cbd5e1" font-size="12.5">• Compares recent vs baseline patterns</text>
+    <text x="30" y="148" fill="#cbd5e1" font-size="12.5">• Evaluates Vitals &amp; PHQ-9/C-SSRS</text>
+    <text x="30" y="170" fill="#cbd5e1" font-size="12.5">• 60s Crisis SLA Sweep &amp; Routing</text>
+    <text x="30" y="190" fill="#94a3b8" font-size="11.5">Personal-baseline change detection</text>
+
+    <rect x="16" y="214" width="233" height="106" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="238" fill="#5eead4" font-size="14" font-weight="700">Clinical Brief &amp; LLM Bridge</text>
+    <text x="30" y="262" fill="#cbd5e1" font-size="12.5">• Pre-Session Brief (/api/brief)</text>
+    <text x="30" y="284" fill="#cbd5e1" font-size="12.5">• OpenRouter / Gemini AI Chat</text>
+    <text x="30" y="306" fill="#cbd5e1" font-size="12.5">• PDFKit Treatment Reports</text>
+
+    <rect x="16" y="334" width="233" height="98" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="30" y="358" fill="#7dd3fc" font-size="14" font-weight="700">Security &amp; Rate Limiting</text>
+    <text x="30" y="382" fill="#cbd5e1" font-size="12.5">• Firebase ID Token (checkRevoked)</text>
+    <text x="30" y="404" fill="#cbd5e1" font-size="12.5">• Token-Bucket AI Rate Limiter</text>
+    <text x="30" y="424" fill="#94a3b8" font-size="11.5">Claim-Verified Role Enforcement</text>
+  </g>
+
+  <!-- COLUMN 4: PYTHON ML SERVICE -->
+  <g transform="translate(978, 162)">
+    <rect width="254" height="450" rx="16" fill="rgba(15, 23, 42, 0.78)" stroke="rgba(251, 113, 133, 0.5)" stroke-width="1.5" />
+    <rect width="254" height="6" rx="3" fill="url(#accentRose)" />
+    <text x="20" y="34" fill="#fda4af" font-size="12" font-weight="800" letter-spacing="1.1">4. ML &amp; SAFETY ENGINE</text>
+    <text x="20" y="58" fill="#f8fafc" font-size="20" font-weight="700">Python ML Service</text>
+
+    <rect x="16" y="78" width="222" height="122" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="28" y="102" fill="#fda4af" font-size="14" font-weight="700">Crisis NLP Classifier</text>
+    <text x="28" y="126" fill="#cbd5e1" font-size="12.5">• FastAPI + scikit-learn</text>
+    <text x="28" y="148" fill="#cbd5e1" font-size="12.5">• TF-IDF + Logistic Regression</text>
+    <text x="28" y="170" fill="#fda4af" font-size="12" font-weight="700">• 27/28 flagged (40-sent test)</text>
+    <text x="28" y="190" fill="#94a3b8" font-size="11.5">ML + safety-rule triage system</text>
+
+    <rect x="16" y="214" width="222" height="114" rx="12" fill="rgba(30, 41, 59, 0.75)" stroke="rgba(148,163,184,0.2)" />
+    <text x="28" y="238" fill="#fcd34d" font-size="14" font-weight="700">Shared Crisis Lexicon</text>
+    <text x="28" y="262" fill="#cbd5e1" font-size="12.5">• Hard / Soft / Idiom / Negation</text>
+    <text x="28" y="284" fill="#cbd5e1" font-size="12.5">• English + Hinglish Ideation</text>
+    <text x="28" y="306" fill="#cbd5e1" font-size="12.5">• Synced: Python ↔ Node ↔ Dart</text>
+
+    <rect x="16" y="342" width="222" height="90" rx="12" fill="rgba(244, 63, 94, 0.12)" stroke="rgba(244, 63, 94, 0.4)" />
+    <text x="28" y="366" fill="#fda4af" font-size="14" font-weight="700">Fail-Safe Triage Policy</text>
+    <text x="28" y="390" fill="#e2e8f0" font-size="12">• Model 503 → Rules still escalate</text>
+    <text x="28" y="412" fill="#e2e8f0" font-size="12">• Every escalation → Therapist</text>
+  </g>
+
+  <!-- HORIZONTAL ARROWS -->
+  <line x1="313" y1="310" x2="354" y2="310" stroke="#2dd4bf" stroke-width="2.5" marker-end="url(#arrowTeal)" />
+  <line x1="358" y1="340" x2="317" y2="340" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowBlue)" />
+  <text x="335" y="300" text-anchor="middle" fill="#5eead4" font-size="10.5" font-weight="700">Writes</text>
+  <text x="335" y="357" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">Stream</text>
+
+  <line x1="623" y1="310" x2="664" y2="310" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowBlue)" />
+  <line x1="668" y1="340" x2="627" y2="340" stroke="#818cf8" stroke-width="2.5" marker-end="url(#arrowPurple)" />
+  <text x="645" y="300" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">Events</text>
+  <text x="645" y="357" text-anchor="middle" fill="#a5b4fc" font-size="10.5" font-weight="700">Alerts</text>
+
+  <line x1="933" y1="310" x2="974" y2="310" stroke="#818cf8" stroke-width="2.5" marker-end="url(#arrowPurple)" />
+  <line x1="978" y1="340" x2="937" y2="340" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrowRose)" />
+  <text x="955" y="300" text-anchor="middle" fill="#a5b4fc" font-size="10.5" font-weight="700">Text</text>
+  <text x="955" y="357" text-anchor="middle" fill="#fda4af" font-size="10.5" font-weight="700">Risk</text>
+
+  <!-- BOTTOM CLOSED-LOOP BANNER -->
+  <g transform="translate(48, 642)">
+    <rect width="1184" height="114" rx="16" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(45, 212, 191, 0.35)" stroke-width="1.5" />
+    <text x="24" y="32" fill="#5eead4" font-size="12.5" font-weight="800" letter-spacing="1.2">END-TO-END CLINICAL WORKFLOW (CLOSED-LOOP DIGITAL TWIN)</text>
+
+    <g transform="translate(24, 48)">
+      <rect x="0" y="0" width="208" height="48" rx="10" fill="rgba(45,212,191,0.10)" stroke="rgba(45,212,191,0.35)" />
+      <text x="14" y="20" fill="#5eead4" font-size="12" font-weight="700">1. Capture Signals</text>
+      <text x="14" y="38" fill="#cbd5e1" font-size="11">Check-ins, PHQ-9, Watch BPM</text>
+
+      <line x1="212" y1="24" x2="232" y2="24" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrowTeal)" />
+
+      <rect x="236" y="0" width="208" height="48" rx="10" fill="rgba(56,189,248,0.10)" stroke="rgba(56,189,248,0.35)" />
+      <text x="250" y="20" fill="#7dd3fc" font-size="12" font-weight="700">2. Sync &amp; Validate</text>
+      <text x="250" y="38" fill="#cbd5e1" font-size="11">Firestore Rules &amp; Offline Queue</text>
+
+      <line x1="448" y1="24" x2="468" y2="24" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+      <rect x="472" y="0" width="208" height="48" rx="10" fill="rgba(129,140,248,0.10)" stroke="rgba(129,140,248,0.35)" />
+      <text x="486" y="20" fill="#a5b4fc" font-size="12" font-weight="700">3. ML + Rule Triage</text>
+      <text x="486" y="38" fill="#cbd5e1" font-size="11">NLP Classifier + Crisis Lexicon</text>
+
+      <line x1="684" y1="24" x2="704" y2="24" stroke="#818cf8" stroke-width="2" marker-end="url(#arrowPurple)" />
+
+      <rect x="708" y="0" width="208" height="48" rx="10" fill="rgba(244,63,94,0.12)" stroke="rgba(244,63,94,0.4)" />
+      <text x="722" y="20" fill="#fda4af" font-size="12" font-weight="700">4. Crisis Escalation</text>
+      <text x="722" y="38" fill="#cbd5e1" font-size="11">FCM Push + 60s SLA Sweep</text>
+
+      <line x1="920" y1="24" x2="940" y2="24" stroke="#fb7185" stroke-width="2" marker-end="url(#arrowRose)" />
+
+      <rect x="944" y="0" width="192" height="48" rx="10" fill="rgba(45,212,191,0.12)" stroke="rgba(45,212,191,0.4)" />
+      <text x="958" y="20" fill="#5eead4" font-size="12" font-weight="700">5. Care Team Action</text>
+      <text x="958" y="38" fill="#cbd5e1" font-size="11">Therapist &amp; Caregiver Alerts</text>
+    </g>
+  </g>
+</svg>
